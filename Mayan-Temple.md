@@ -2,11 +2,11 @@ Mayan Temple
 
 Footprint: 43x43
 
-Screenshot 1
+**Screenshot 1**
 ![](http://nikit.nl/sharedimages/mayantemple1.png)
-Screenshot 2
-
-Screenshot 3
-
-
-Screenshot 4
+**Screenshot 2**
+![](http://nikit.nl/sharedimages/mayantemple2.png)
+**Screenshot 3**
+![](http://nikit.nl/sharedimages/mayantemple3.png)
+**Screenshot 4**
+![](http://nikit.nl/sharedimages/mayantemple4.png)
