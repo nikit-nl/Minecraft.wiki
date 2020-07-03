@@ -1,6 +1,6 @@
-Mayan Temple
+# Mayan Temple
 
-Footprint: 43x43
+**Footprint**: 43x43
 
 **Screenshot 1**
 
